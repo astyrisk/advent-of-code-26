@@ -1,7 +1,10 @@
 from collections import Counter
+from pathlib import Path
 import math
 
-with open("input1.txt", encoding="utf-8") as file:
+input_path = Path(__file__).with_name("input1.txt")
+
+with open(input_path, encoding="utf-8") as file:
     text = file.read()
 
     arr = text.split('\n')
