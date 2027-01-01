@@ -3,6 +3,10 @@ const input = @embedFile("input.txt");
 const print = std.debug.print;
 
 // TODO: use KMP solution.
+// Refs:
+// https://cp-algorithms.com/string/prefix-function.html
+// Knuth, Morris & Pratt, "Fast Pattern Matching in Strings" (1977)
+// https://doi.org/10.1137/0206024
 fn kmp(line: []const u8) void {
     _ = line;
 }

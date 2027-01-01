@@ -10,6 +10,8 @@ https://cses.fi/problemset/task/1733/
   every residue class mod `k` contains only matching non-`?` characters. Start
   `k` at the number of distinct characters.
 - [ ] **KMP** — TODO
+  - [cp-algorithms: Prefix function](https://cp-algorithms.com/string/prefix-function.html)
+  - [Knuth, Morris & Pratt, *Fast Pattern Matching in Strings* (1977)](https://doi.org/10.1137/0206024)
 - [ ] **Z-array** — TODO
 
 ## Files
